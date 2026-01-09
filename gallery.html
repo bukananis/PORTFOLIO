@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>GALLERY | MUHAMMAD ANAS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body, h1, h2, h3, h4, h5, h6 { font-family: 'Inter', sans-serif; }
+        body { background-color: #f5f5f7; color: #1d1d1f; margin: 0; padding-top: 100px; }
+        
+        /* Navigation Bar - Grey*/
+        .solid-nav { 
+            background-color: #333333 !important; 
+            height: 75px; 
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            z-index: 1001; 
+        }
+
+        .solid-nav a { 
+            color: white !important; 
+            background: none !important;
+            transition: 0.2s ease-in-out;
+            font-weight: 400;
+            text-decoration: none;
+        }
+        
+        /* HOVER EFFECT: bold colour biru*/
+        .solid-nav a:hover { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Active Page Style */
+        .active-link { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Adjustment untuk tak tutup nav bar*/
+        .main-container {
+            padding-top: 110px;
+        }
+
+        /* Tajuk */
+        .category-title {
+            font-weight: 600;
+            font-size: 22px;
+            margin: 40px 0 20px 15px;
+            color: #808080;
+        }
+        
+        /* Gambar Gallery */
+        .gallery-img { 
+            width: 100%; 
+            border-radius: 22px; 
+            margin-bottom: 25px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+            object-fit: cover;
+            height: 300px;
+            display: block;
+        }
+
+        /* Kesan Hover - gambar macam naik */
+        .gallery-img:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+        .footer-custom {
+            background-color: #ffffff;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+        .social-links a { font-size: 24px; margin: 0 15px; color: #86868b; transition: 0.3s; text-decoration: none; display: inline-block; }
+        .social-links a:hover { transform: translateY(-3px); color: #0071e3; }
+        .footer-name { font-weight: 600; color: #1d1d1f; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="w3-top">
+    <div class="w3-bar solid-nav">
+        <div class="w3-content" style="max-width:1200px; width:100%; display: flex; justify-content: space-between; align-items: center;">
+            <a href="index.html" class="w3-bar-item w3-button w3-hover-none">HOME</a>
+            <div class="w3-right w3-hide-small">
+                <a href="aboutme.html" class="w3-bar-item w3-button w3-hover-none">ABOUT ME</a>
+                <a href="skills.html" class="w3-bar-item w3-button w3-hover-none">SKILLS</a>
+                <a href="education.html" class="w3-bar-item w3-button w3-hover-none">EDUCATION</a>
+                <a href="experience.html" class="w3-bar-item w3-button w3-hover-none">EXPERIENCE</a>
+                <a href="gallery.html" class="w3-bar-item w3-button w3-hover-none active-link">GALLERY</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="w3-content main-container w3-padding-64" style="max-width:1100px">
+    <h2 style="font-weight:600; font-size:40px; margin-bottom:10px; padding-left:15px;">GALLERY OF WORK</h2>
+    
+    <h3 class="category-title">DESIGN TASK</h3>
+    <div class="w3-row-padding">
+        <div class="w3-third"><a href="gambar/pic22.png"><img src="gambar/pic22.png" alt="Design" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic33.png"><img src="gambar/pic33.png" alt="Design" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic55.png"><img src="gambar/pic55.png" alt="Design" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic44.png"><img src="gambar/pic44.png" alt="Design" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic77.png"><img src="gambar/pic77.png" alt="Design" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic5.jpeg"><img src="gambar/pic5.jpeg" alt="Technical" class="gallery-img"></a></div>
+    </div>
+
+    <h3 class="category-title">TECHNICAL TASK</h3>
+    <div class="w3-row-padding">
+        <div class="w3-third"><a href="gambar/pic00.jpeg"><img src="gambar/pic00.jpeg" alt="Technical" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic88.jpeg"><img src="gambar/pic88.jpeg" alt="Technical" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic11.jpeg"><img src="gambar/pic11.jpeg" alt="Technical" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic3.jpeg"><img src="gambar/pic3.jpeg" alt="Technical" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic4.jpeg"><img src="gambar/pic4.jpeg" alt="Technical" class="gallery-img"></a></div>
+        <div class="w3-third"><a href="gambar/pic99.jpeg"><img src="gambar/pic99.jpeg" alt="Design" class="gallery-img"></a></div>
+    </div>
+</div>
+
+<footer class="w3-center footer-custom">
+    <div class="w3-content">
+        <p class="footer-name">CONTACT ME HERE</p>
+        <div class="social-links">
+            <a href="https://wa.me/601114624254" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/anazxix" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@user1276543211" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p style="font-size: 12px; color: #86868b; margin-top: 20px;">&copy; 2026 All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

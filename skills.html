@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SKILLS | MUHAMMAD ANAS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body, h1, h2, h3, h4, h5, h6 { font-family: 'Inter', sans-serif; }
+        body { background-color: #f5f5f7; color: #1d1d1f; margin: 0; padding-top: 100px; }
+        
+        /* Navigation Bar - Grey*/
+        .solid-nav { 
+            background-color: #333333 !important; 
+            height: 75px; 
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            z-index: 1000; 
+        }
+
+        .solid-nav a { 
+            color: white !important; 
+            background: none !important;
+            transition: 0.2s ease-in-out;
+            font-weight: 400;
+        }
+        
+        /* HOVER EFFECT: bold colur biru */
+        .solid-nav a:hover { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Active Page Style */
+        .active-link { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Content Adjustment - sama dengan prev page about me */
+        .main-container {
+            padding-top: 110px; /* space dari bar ke content */
+        }
+
+        .section-header { 
+            font-weight: 600; 
+            font-size: 40px; 
+            margin-bottom: 25px; /* space between title dengan card */
+            padding-left: 10px;
+            color: #1d1d1f;
+        }
+
+        .content-card { 
+            background: white; 
+            border-radius: 22px; 
+            padding: 40px; 
+            box-shadow: 0 8px 30px rgba(0,0,0,0.04); 
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .skill-logo-only {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+            margin-right: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .skill-logo-only img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .skill-info { flex-grow: 1; }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: bottom;
+            margin-bottom: 12px;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            font-size: 16px;
+            color: #1d1d1f;
+        }
+
+        .skill-percentage {
+            font-weight: 600;
+            font-size: 14px;
+            color: #0071e3;
+        }
+
+        .custom-progress-bg {
+            background-color: #f0f0f2;
+            border-radius: 20px;
+            height: 8px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .custom-progress-bar {
+            background-color: #0071e3;
+            height: 100%;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="w3-top">
+        <div class="w3-bar solid-nav">
+            <div class="w3-content" style="max-width:1200px; width:100%; display: flex; justify-content: space-between; align-items: center;">
+                <a href="index.html" class="w3-bar-item w3-button w3-hover-none">HOME</a>
+                <div class="w3-right w3-hide-small">
+                    <a href="aboutme.html" class="w3-bar-item w3-button w3-hover-none">ABOUT ME</a>
+                    <a href="skills.html" class="w3-bar-item w3-button w3-hover-none active-link">SKILLS</a>
+                    <a href="education.html" class="w3-bar-item w3-button w3-hover-none">EDUCATION</a>
+                    <a href="experience.html" class="w3-bar-item w3-button w3-hover-none">EXPERIENCE</a>
+                    <a href="gallery.html" class="w3-bar-item w3-button w3-hover-none">GALLERY</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="w3-content main-container w3-padding-64" style="max-width:800px">
+        <h2 class="section-header">MY SKILLS</h2>
+        
+        <div class="content-card">
+            <div class="skill-item">
+                <div class="skill-logo-only">
+                    <img src="gambar/logo9.jpeg" alt="Office">
+                </div>
+                <div class="skill-info">
+                    <div class="skill-header">
+                        <span class="skill-name">Microsoft Office</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="custom-progress-bg">
+                        <div class="custom-progress-bar" style="width:80%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-logo-only">
+                    <img src="gambar/logo10.jpeg" alt="Design">
+                </div>
+                <div class="skill-info">
+                    <div class="skill-header">
+                        <span class="skill-name">Graphic Design</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="custom-progress-bg">
+                        <div class="custom-progress-bar" style="width:60%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-logo-only">
+                    <img src="gambar/logo12.png" alt="Video">
+                </div>
+                <div class="skill-info">
+                    <div class="skill-header">
+                        <span class="skill-name">Video Editing</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="custom-progress-bg">
+                        <div class="custom-progress-bar" style="width:70%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-logo-only">
+                    <img src="gambar/logo13.jpg" alt="Web">
+                </div>
+                <div class="skill-info">
+                    <div class="skill-header">
+                        <span class="skill-name">Web Development</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="custom-progress-bg">
+                        <div class="custom-progress-bar" style="width:60%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-logo-only">
+                    <img src="gambar/logo14.png" alt="Comm">
+                </div>
+                <div class="skill-info">
+                    <div class="skill-header">
+                        <span class="skill-name">Communication and Teamwork</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="custom-progress-bg">
+                        <div class="custom-progress-bar" style="width:75%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+        

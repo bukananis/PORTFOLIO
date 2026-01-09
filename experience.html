@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>EXPERIENCE | MUHAMMAD ANAS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body, h1, h2, h3, h4, h5, h6 { font-family: 'Inter', sans-serif; }
+        body { background-color: #f5f5f7; color: #1d1d1f; margin: 0; padding-top: 100px; }
+        
+        /* Navigation Bar - Grey */
+        .solid-nav { 
+            background-color: #333333 !important; 
+            height: 75px; 
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            z-index: 1001; 
+        }
+
+        .solid-nav a { 
+            color: white !important; 
+            background: none !important;
+            transition: 0.2s ease-in-out;
+            font-weight: 400;
+            text-decoration: none;
+        }
+        
+        /* HOVER EFFECT: bold colour biru */
+        .solid-nav a:hover { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Active Page Style */
+        .active-link { 
+            font-weight: 700 !important;
+            color: #0071e3 !important;
+        }
+
+        /* Adjustment untuk tak tutup Nav Bar */
+        .main-container {
+            padding-top: 110px;
+        }
+
+        .content-card { 
+            background: white; 
+            border-radius: 22px; 
+            padding: 40px; 
+            box-shadow: 0 8px 30px rgba(0,0,0,0.04); 
+        }
+
+        .exp-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+
+        .exp-logo {
+            width: 70px;
+            height: 70px;
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fcfcfc;
+            border-radius: 12px;
+            padding: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .exp-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .timeline-content { 
+            border-left: 3px solid #0071e3; 
+            padding-left: 25px; 
+            margin-left: 25px; 
+            flex-grow: 1;
+        }
+
+        .exp-title { font-weight: 600; margin: 0; font-size: 18px; }
+        .exp-role { color: #0071e3; margin: 2px 0; font-size: 14px; font-weight: 500; }
+        .exp-desc { color: #6e6e73; line-height: 1.6; margin: 8px 0 0 0; font-size: 15px; }
+
+        .exp-item:last-child { margin-bottom: 0; }
+    </style>
+</head>
+<body>
+
+<div class="w3-top">
+    <div class="w3-bar solid-nav">
+        <div class="w3-content" style="max-width:1200px; width:100%; display: flex; justify-content: space-between; align-items: center;">
+            <a href="index.html" class="w3-bar-item w3-button w3-hover-none">HOME</a>
+            <div class="w3-right w3-hide-small">
+                <a href="aboutme.html" class="w3-bar-item w3-button w3-hover-none">ABOUT ME</a>
+                <a href="skills.html" class="w3-bar-item w3-button w3-hover-none">SKILLS</a>
+                <a href="education.html" class="w3-bar-item w3-button w3-hover-none">EDUCATION</a>
+                <a href="experience.html" class="w3-bar-item w3-button w3-hover-none active-link">EXPERIENCE</a>
+                <a href="gallery.html" class="w3-bar-item w3-button w3-hover-none">GALLERY</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="w3-content main-container w3-padding-64" style="max-width:900px">
+    <h2 style="font-weight:600; font-size:40px; margin-bottom:30px; padding-left:10px;">EXPERIENCE OF WORKING</h2>
+    
+    <div class="content-card">
+        
+        <div class="exp-item">
+            <div class="exp-logo">
+                <img src="gambar/logo5.png" alt="SCT Logo">
+            </div>
+            <div class="timeline-content">
+                <h4 class="exp-title">SCRAP COMPUTER TRADING</h4>
+                <p class="exp-role">Sales & Technical (Intern) | July 2025 - September 2025</p>
+                <p class="exp-desc">Direct involvement in technical operations and sales support.</p>
+            </div>
+        </div>
+
+        <hr style="border-top: 1px solid #f2f2f2; margin: 25px 0 25px 95px;">
+
+        <div class="exp-item">
+            <div class="exp-logo">
+                <img src="gambar/logo6.png" alt="Concorde Logo">
+            </div>
+            <div class="timeline-content">
+                <h4 class="exp-title">CONCORDE CAFE</h4>
+                <p class="exp-role">Waiter (Part-time) | July 2023 - August 2023</p>
+                <p class="exp-desc">Provided excellent customer service in a fast-paced cafe environment.</p>
+            </div>
+        </div>
+
+        <hr style="border-top: 1px solid #f2f2f2; margin: 25px 0 25px 95px;">
+
+        <div class="exp-item">
+            <div class="exp-logo">
+                <img src="gambar/logo7.png" alt="SOGO Logo">
+            </div>
+            <div class="timeline-content">
+                <h4 class="exp-title">SOGO</h4>
+                <p class="exp-role">Promoter (Part-time) | September 2024 - October 2024</p>
+                <p class="exp-desc">Delivered friendly and efficient service, contributing to a positive customer experience.</p>
+            </div>
+        </div>
+
+        <hr style="border-top: 1px solid #f2f2f2; margin: 25px 0 25px 95px;">
+
+        <div class="exp-item">
+            <div class="exp-logo">
+                <img src="gambar/logo8.png" alt="UNIFI Logo">
+            </div>
+            <div class="timeline-content">
+                <h4 class="exp-title">UNIFI</h4>
+                <p class="exp-role">Promoter (Part-time) | February 2025 - March 2025</p>
+                <p class="exp-desc">Prepared and served customers in a timely manner.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
